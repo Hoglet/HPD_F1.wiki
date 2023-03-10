@@ -26,3 +26,6 @@ For handy reference, here are some US based class rules for indoor carpet racing
 >         - [ ] Solid rear axle
 >         - [ ] No min ride height
 >         - [ ] 40mm max wheel width
+
+
+![HPDCarpet](https://user-images.githubusercontent.com/34862280/224415232-4faacc86-4767-4488-93ce-33e5d3e4cf31.jpg)
