@@ -4,6 +4,8 @@ Contribute by adding information about where to buy parts, how to print, how to 
 
 [Where to buy](Tips-on-where-to-buy-components)
 
+[Build instructions](Build-instructions)
+
 [Recommended materials](Recommended-materials)
 
 [Setups](Setups)
