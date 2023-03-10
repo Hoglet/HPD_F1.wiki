@@ -9,7 +9,7 @@ Amain Hobbies is one option for online purchases. Flat rate shipping, and free o
 * [F1 Carbon Axle and Right Hub - Spool](https://www.amainhobbies.com/exotek-f1-spool-w-1-4-carbon-axle-right-hub-exo2096/p1429971) Use for carpet racing
 * [Axle and Gear Diff](https://www.amainhobbies.com/schumacher-icon-gear-differential-set-steel-schu8180/p1416121) Use for asphalt
 * [Left Hub](https://www.amainhobbies.com/exotek-f1-ultra-aluminum-left-clamping-hub-exor4021/p1387269)
-* [64 Pitch Pinion Gear](https://www.amainhobbies.com/am-arrowmax-sl-molded-composite-64p-pinion-gear-40t-amx-464040/p947549?v=893724) (For use with 64p spur gear on carbon axle)
+* [64 Pitch Pinion Gear](https://www.amainhobbies.com/am-arrowmax-sl-molded-composite-64p-pinion-gear-40t-amx-464040/p947549?v=893724) (For use with 64p spur gear on spool. Get 48p if running factory axle or gear diff)
 * [Spur Gear 64p](https://www.amainhobbies.com/kimbrough-64p-precision-spur-gear-80t-kim203/p155986?v=155986)
 * [Rear Axle Bearings - Only if using carbon axle](https://www.amainhobbies.com/exotek-f1-ultra-1-4-hd-rear-axle-bearings-2-exor4007/p1387280)
 
