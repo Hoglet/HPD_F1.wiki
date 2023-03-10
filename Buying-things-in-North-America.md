@@ -4,7 +4,7 @@ Amain Hobbies is one option for online purchases. Flat rate shipping, and free o
 * [Lexan F1 Body - Optional](https://www.amainhobbies.com/montech-f18-formula-1-body-clear-mtb-018-009/p873658)
 * [F1 Carbon Axle and Right Hub - Optional](https://www.amainhobbies.com/exotek-f1-spool-w-1-4-carbon-axle-right-hub-exo2096/p1429971)
 * [Left Hub - Optional](https://www.amainhobbies.com/exotek-f1-ultra-aluminum-left-clamping-hub-exor4021/p1387269)
-* [64 Pitch Pinion Gear - For use with 64p spur gear on carbon axle](https://www.amainhobbies.com/am-arrowmax-sl-molded-composite-64p-pinion-gear-40t-amx-464040/p947549?v=893724)
+* [64 Pitch Pinion Gear](https://www.amainhobbies.com/am-arrowmax-sl-molded-composite-64p-pinion-gear-40t-amx-464040/p947549?v=893724) ( For use with 64p spur gear on carbon axle)
 * [Spur Gear 64p - Optional](https://www.amainhobbies.com/kimbrough-64p-precision-spur-gear-80t-kim203/p155986?v=155986)
 * [Rear Axle Bearings - Only if using carbon axle](https://www.amainhobbies.com/exotek-f1-ultra-1-4-hd-rear-axle-bearings-2-exor4007/p1387280)
 * [Front Wheel Bearings](https://www.amainhobbies.com/tekno-rc-6x10x3mm-ball-bearing-4-tkrbb06103/p231840)
