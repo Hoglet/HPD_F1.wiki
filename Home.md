@@ -14,24 +14,24 @@ If you wish to run a carbon/steel axle from a Roche/Exotek/CRC, you will need to
 For the front end of the EVO2, you can stack small washers under the front spring to adjust the ride height upwards, and use the grub screws to adjust the ride height downwards.
 
 For handy reference, here are some US based class rules for indoor carpet racing. The EVO2/EVO3 car will need weight added but fits within the class (My car as it sits has 187 mm width, 265 mm wheelbase).
-    - [ ] UF1, F2 class
-        - [ ] ROAR 25.5 motor
-        - [ ] ROAR Blinky ESC
-        - [ ] F1 Lexan, molded wings
-        - [ ] 190mm max width
-        - [ ] 270mm max wheelbase
-        - [ ] 2s lipo, 8.44v max voltage
-        - [ ] 1020g min weight
-        - [ ] Solid rear axle
-        - [ ] 3mm min ride height
-    - [ ] USVTA F1
-        - [ ] ROAR 25.5 motor
-        - [ ] ESC free?
-        - [ ] F1 Lexan, molded wings
-        - [ ] 190mm max width
-        - [ ] 285mm max wheelbase
-        - [ ] 2s lipo, 8.4 max voltage
-        - [ ] 1050g min weight
-        - [ ] Solid rear axle
-        - [ ] No min ride height
-        - [ ] 40mm max wheel width
+*     - [ ] UF1, F2 class
+*         - [ ] ROAR 25.5 motor
+*         - [ ] ROAR Blinky ESC
+*         - [ ] F1 Lexan, molded wings
+*         - [ ] 190mm max width
+*         - [ ] 270mm max wheelbase
+*         - [ ] 2s lipo, 8.44v max voltage
+*         - [ ] 1020g min weight
+*         - [ ] Solid rear axle
+*         - [ ] 3mm min ride height
+*     - [ ] USVTA F1
+*         - [ ] ROAR 25.5 motor
+*         - [ ] ESC free?
+*         - [ ] F1 Lexan, molded wings
+*         - [ ] 190mm max width
+*         - [ ] 285mm max wheelbase
+*         - [ ] 2s lipo, 8.4 max voltage
+*         - [ ] 1050g min weight
+*         - [ ] Solid rear axle
+*         - [ ] No min ride height
+*         - [ ] 40mm max wheel width
