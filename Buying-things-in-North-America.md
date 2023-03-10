@@ -1,7 +1,7 @@
 Amain Hobbies is one option for online purchases. Flat rate shipping, and free over 100 dollars. These are the parts I used.
 * [Front Wing - Optional](https://www.amainhobbies.com/montech-2017-1-10-f1-front-wing-black-mtb-017-006/p873647)
 * [Rear Wing - Optional](https://www.amainhobbies.com/montech-1-10-f1-rear-wing-black-mtb-015-007/p873635)
-* [Lexan F1 Body](https://www.amainhobbies.com/montech-f18-formula-1-body-clear-mtb-018-009/p873658)
+* [Lexan F1 Body - Optional](https://www.amainhobbies.com/montech-f18-formula-1-body-clear-mtb-018-009/p873658)
 * [F1 Carbon Axle and Right Hub - Optional](https://www.amainhobbies.com/exotek-f1-spool-w-1-4-carbon-axle-right-hub-exo2096/p1429971)
 * [Left Hub - Optional](https://www.amainhobbies.com/exotek-f1-ultra-aluminum-left-clamping-hub-exor4021/p1387269)
 * [64 Pitch Pinion Gear - For use with 64p spur gear on carbon axle](https://www.amainhobbies.com/am-arrowmax-sl-molded-composite-64p-pinion-gear-40t-amx-464040/p947549?v=893724)
