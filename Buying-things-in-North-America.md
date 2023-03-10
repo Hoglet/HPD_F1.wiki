@@ -11,4 +11,5 @@ Amain Hobbies is one option for online purchases. Flat rate shipping, and free o
 * [Traxxas Ball End Kit](https://www.amainhobbies.com/traxxas-long-and-short-rod-and-ball-ends-tra1942/p2815)
 * [Servo Saver](https://www.amainhobbies.com/team-associated-rc10f6-servo-saver-asc8689/p632933)
 * [Steering Linkage](https://www.amainhobbies.com/traxxas-36mm-camber-link-turnbuckle-set-2-tra2443/p60934)
+> These are beefy turnbuckles. I had to cut the rods down slightly depending on the servo saver used.
 
