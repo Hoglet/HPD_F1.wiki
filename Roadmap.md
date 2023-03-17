@@ -1,4 +1,4 @@
-##HPD EVO 3
+## HPD EVO 3
 Planned work for this release:
 * Servo saver
 * Steering linkage
@@ -12,3 +12,14 @@ Planned work for this release:
 * ~~New front chassis~~
 * ~~Moving servo rearwards~~
 * ~~Caster adjustment by shims~~
+
+## Mods and hop-ups
+* EV1 style rear
+* Parallel steering (no ackerman) option
+* Anti roll bar
+* Chassis with battery of-center
+
+HPD GT12
+* Main chassis
+* Front suspension
+* 
