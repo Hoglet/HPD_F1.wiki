@@ -4,6 +4,7 @@ This resource is intended to help you get the most out of the project.
 
 Contribute by adding information about where to buy parts, how to print, how to setup the car or some other thing that might help the community. Do make new pages and add links from existing pages.
 
+[Problems and solutions](Problems-and-solutions)
 [Downloads](Downloads)  
 [Where to buy](Tips-on-where-to-buy-components)  
 [Build instructions](Build-instructions)  
