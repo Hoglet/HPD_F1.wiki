@@ -15,11 +15,11 @@ Planned work for this release:
 
 ## Mods and hop-ups
 * EF1 style rear
-* Parallel steering (no ackerman) option
+* Parallel steering (no Ackerman) option
 * Anti roll bar
-* Chassis with battery of-center
+* Chassis with battery off-centre
+* Possibility of caster adjustment to at least 6°
 
 ## HPD GT12
 * Main chassis
 * Front suspension
-* 
