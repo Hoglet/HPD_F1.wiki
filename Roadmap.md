@@ -14,7 +14,7 @@ Planned work for this release:
 * ~~Caster adjustment by shims~~
 
 ## Mods and hop-ups
-* EV1 style rear
+* EF1 style rear
 * Parallel steering (no ackerman) option
 * Anti roll bar
 * Chassis with battery of-center
