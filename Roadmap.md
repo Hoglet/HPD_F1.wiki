@@ -19,7 +19,7 @@ Planned work for this release:
 * Anti roll bar
 * Chassis with battery of-center
 
-HPD GT12
+## HPD GT12
 * Main chassis
 * Front suspension
 * 
