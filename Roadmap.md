@@ -1,10 +1,10 @@
 ## HPD EVO 3
-Planned work for this release:
+Planned for this release:
 * Servo saver
+* New front wing mount block
 * Steering linkage
 * Adjustable damper mount for 50-60 mm shocks
 * Wider front. From 185 -> 189 mm
-* New front wing mount block
 * ~~Fix Ackerman~~
 * ~~Making all parts printable without support~~
 * ~~New rear suspension (pivot point)~~
