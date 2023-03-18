@@ -19,6 +19,7 @@ Planned work for this release:
 * Anti roll bar
 * Chassis with battery off-centre
 * Possibility of caster adjustment to at least 6°
+* "Traditional" front suspension with coil over kingpin.
 
 ## HPD GT12
 * Main chassis
