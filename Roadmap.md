@@ -17,7 +17,7 @@ Planned work for this release:
 * EF1 style rear
 * Parallel steering (no Ackerman) option
 * Anti roll bar
-* Chassis with battery off-centre
+* Chassis with off-centre battery
 * Possibility of caster adjustment to at least 6°
 * "Traditional" front suspension with coil over kingpin.
 
