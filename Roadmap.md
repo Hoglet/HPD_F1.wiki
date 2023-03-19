@@ -25,7 +25,7 @@ Planned for this release:
 * Main chassis
 * Front suspension
 
-## Front wing
+## Wings
 * Improved front wing
   * Easier assembly
   * Support for chassis (so that it stay centred better)
