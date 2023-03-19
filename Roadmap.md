@@ -1,10 +1,10 @@
 ## HPD EVO 3
 Planned for this release:
 * Servo saver
-* New front wing mount block
 * Steering linkage
 * Adjustable damper mount for 50-60 mm shocks
-* Wider front. From 185 -> 189 mm
+* ~~New front wing mount block~~
+* ~~Wider front. From 185 -> 189 mm~~
 * ~~Fix Ackerman~~
 * ~~Making all parts printable without support~~
 * ~~New rear suspension (pivot point)~~
@@ -24,3 +24,8 @@ Planned for this release:
 ## HPD GT12
 * Main chassis
 * Front suspension
+
+## Front wing
+* Improved front wing
+  * Easier assembly
+  * Support for chassis (so that it stay centred better)
