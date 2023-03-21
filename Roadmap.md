@@ -2,7 +2,7 @@
 Planned for this release:
 * Servo saver
 * Steering linkage
-* Adjustable damper mount for 50-60 mm shocks
+* ~~Adjustable damper mount for 50-60 mm shocks~~
 * ~~New front wing mount block~~
 * ~~Wider front. From 185 -> 189 mm~~
 * ~~Fix Ackerman~~
