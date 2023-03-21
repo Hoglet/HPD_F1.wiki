@@ -6,7 +6,7 @@
 [Front wing](https://www.thingiverse.com/thing:4206678)  
 [Crash resistant rear wing](https://www.thingiverse.com/thing:2169777)  
 ## Body shells
-[Body shell for the evo series](https://www.printables.com/model/239620-rc-f1-body-shell-for-hpd-f1-evo)
+[Body shell for the evo series](https://www.printables.com/model/239620-rc-f1-body-shell-for-hpd-f1-evo)  
 [HPD EVO Optional F1 2022 Body Wide](https://www.printables.com/model/275720-rc-f1-hpd-evo-optional-f1-2022-body-wide-flat-esc-)  
 ## Helmets
 [Racing Helmet](https://cults3d.com/en/3d-model/game/racing-helmet)  
