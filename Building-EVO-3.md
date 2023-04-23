@@ -1,4 +1,28 @@
+## Main chassis
+### Sub-BOM
+|Amount	| Description                    |  Part no     | 
+|---	|---                             |---           |
+| 10    | M3x10 counter sunk screw       | ISO 10642  	|
+|  4    | M3x8  button head screw        | ISO 7380     |
+
+
 ## Front end
+### Sub-BOM
+|Amount	| Description                    |  Part no     | Comment |
+|---	|---                             |---           |         |
+|  12   | M3x14 counter sunk screw       | ISO 10642  	|         |
+|  6    | M3x10 counter sunk screw       | ISO 10642  	|         |
+|  4    | M3x8  button head screw        | ISO 7380     |         |
+|  4    | M3x6  socket head screw        | ISO 4762     | Smooth outside, not serrated! |
+|  2    | M2x6  socket head screw        | ISO 4762     |         |
+|  2    | M4x20 counter sunk screw       | ISO 10642  	|         |
+|  2    | M4x25 Hexagon head             | ISO 4017     |         |
+|  2    | M4 nylock nut                  | ISO 7040     |         |
+|  14   | 5.8mm ball end                 | Traxxas 1942 |         |
+|  3    | 8x12x3.5mm ball bearing        |              |         |
+|  4    | 6x10x3mm ball bearing          |              |         |
+
+
 ### Preparing parts
 * Put balls in their sockets. See to it that balls can move smoothly, see ["binding balls"](Binding-balls) for help. 
 If the ball still binds then you can use a ball screw (it comes two in a [Traxxas 1942](https://traxxas.com/products/parts/1942) package) with a Dremel to enlarge it somewhat. 
