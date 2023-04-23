@@ -1,4 +1,10 @@
+
+**This is a work in progress**
+
+
 ## Main chassis
+
+
 ### Sub-BOM
 |Amount	| Description                    |  Part no     | 
 |---	|---                             |---           |
@@ -9,7 +15,7 @@
 ## Front end
 ### Sub-BOM
 |Amount	| Description                    |  Part no     | Comment |
-|---	|---                             |---           |         |
+|---	|---                             |---           |---      |
 |  12   | M3x14 counter sunk screw       | ISO 10642  	|         |
 |  6    | M3x10 counter sunk screw       | ISO 10642  	|         |
 |  4    | M3x8  button head screw        | ISO 7380     |         |
@@ -28,13 +34,21 @@
 If the ball still binds then you can use a ball screw (it comes two in a [Traxxas 1942](https://traxxas.com/products/parts/1942) package) with a Dremel to enlarge it somewhat. 
 * Reaming of upper suspension mount: This can be done by using a M3 socket head screw and a dremel.
 
-<Video here>
-
-
 
 ### Assembly of servo saver
 
 ### Assembly
 
-
-To be continued....
+## Rear end
+### Sub-BOM
+|Amount	| Description                    |  Part no     | 
+|---	|---                             |---           |
+| 11    | M3x10 counter sunk screw       | ISO 10642  	|
+|  1    | M3x14 counter sunk screw       | ISO 10642  	|
+|  2    | M3x8  button head screw        | ISO 7380     |
+|  4    | M3x12 button head screw        | ISO 7380     |
+|  2    | M3x10  socket head screw       | ISO 4762     |
+|  1    | 5.8mm ball end                 | Traxxas 1942 | 
+|  4    | M3 nut                         | ISO 4032     |
+|  4    | M3x16 grub screw               | ISO 4026     |
+|  2    | 10x15x4mm ball bearing         |              |
