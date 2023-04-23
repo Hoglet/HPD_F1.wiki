@@ -1,9 +1,10 @@
 
 **This is a work in progress**
 
-##BOM
+## BOM
+
 |Amount	| Description                    |  Part no     | Comment |
-|---	|---                             |---           |         |
+|---	|---                             |---           |---      |
 |  2    | M4x20 counter sunk screw       | ISO 10642  	|         |
 |  2    | M4x25 Hexagon head screw       | ISO 4017     |         |
 |  2    | M4 nylock nut                  | ISO 7040     |         |
