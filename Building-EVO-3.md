@@ -3,24 +3,41 @@
 
 ## BOM
 
+### Screws
 |Amount	| Description                    |  Part no     | Comment |
 |---	|---                             |---           |---      |
 |  2    | M4x20 counter sunk screw       | ISO 10642  	|         |
 |  2    | M4x25 Hexagon head screw       | ISO 4017     |         |
-|  2    | M4 nylock nut                  | ISO 7040     |         |
+|       |                                |       	|         |
 | 13    | M3x14 counter sunk screw       | ISO 10642  	|         |
 | 27    | M3x10 counter sunk screw       | ISO 10642  	|         |
 |  10   | M3x8  button head screw        | ISO 7380     |         |
 |  4    | M3x12 button head screw        | ISO 7380     |         |
 |  4    | M3x6  socket head screw        | ISO 4762     | Smooth outside, not serrated! |
-|  2    | M3x10  socket head screw       | ISO 4762     |         |
-|  4    | M3 nut                         | ISO 4032     |         |
+|  2    | M3x10 socket head screw        | ISO 4762     |         |
 |  4    | M3x16 grub screw               | ISO 4026     |         |
+|       |                                |       	|         |
 |  2    | M2x6  socket head screw        | ISO 4762     |         |
+
+### Nuts
+|Amount	| Description                    |  Part no     | Comment |
+|---	|---                             |---           |---      |
 |  15   | 5.8mm ball end                 | Traxxas 1942 |         |
+|  4    | M3 nut                         | ISO 4032     |         |
+|  2    | M4 nylock nut                  | ISO 7040     |         |
+
+### Bearings
+|Amount	| Description                    |  Part no     | Comment |
+|---	|---                             |---           |---      |
 |  3    | 8x12x3.5mm ball bearing        |              |         |
 |  4    | 6x10x3mm ball bearing          |              |         |
 |  2    | 10x15x4mm ball bearing         |              |         |
+
+### Misc
+|Amount	| Description                    |  Part no     | Comment |
+|---	|---                             |---           |---      |
+|  15   | 5.8mm ball end                 | Traxxas 1942 |         |
+
 
 ## Main chassis
 
