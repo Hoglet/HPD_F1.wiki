@@ -72,7 +72,7 @@ If the ball still binds then you can use a ball screw (it comes two in a [Traxxa
 * Reaming of upper suspension mount: This can be done by using a M3 socket head screw and a dremel.
 
 ### Assembly video
-[![Youtube video]](https://i9.ytimg.com/vi/q9iiYZdG5TE/mqdefault.jpg?sqp=CID-tKIG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFogYShlMA8=&rs=AOn4CLCQ7rykoENMlmVi7MNj0L3rVs8hfQ)(https://www.youtube.com/embed/3eADkIspEUI)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3eADkIspEUI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 ## Rear end
 ### Sub-BOM
