@@ -71,10 +71,8 @@
 If the ball still binds then you can use a ball screw (it comes two in a [Traxxas 1942](https://traxxas.com/products/parts/1942) package) with a Dremel to enlarge it somewhat. 
 * Reaming of upper suspension mount: This can be done by using a M3 socket head screw and a dremel.
 
-
-### Assembly of servo saver
-
-### Assembly
+### Assembly video
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/3eADkIspEUI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`
 
 ## Rear end
 ### Sub-BOM
