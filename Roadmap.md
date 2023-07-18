@@ -1,7 +1,7 @@
 ## HPD EVO 3
 Planned for this release:
-* Servo saver
-* Steering linkage
+* ~~Servo saver~~
+* ~~Steering linkage~~
 * ~~Adjustable damper mount for 50-60 mm shocks~~
 * ~~New front wing mount block~~
 * ~~Wider front. From 185 -> 189 mm~~
@@ -14,12 +14,20 @@ Planned for this release:
 * ~~Caster adjustment by shims~~
 
 ## Mods and hop-ups
-* EF1 style rear
+* ~~EF1 style rear~~
 * Parallel steering (no Ackerman) option
-* Anti roll bar
-* Chassis with off-centre battery
-* Possibility of caster adjustment to at least 6°
-* "Traditional" front suspension with coil over kingpin.
+* ~~Anti roll bar~~
+* ~~Transverse battery chassis~~
+* ~~Possibility of caster adjustment to at least 6°~~
+* ~~"Traditional" front suspension with coil over kingpin.~~
+* Publish the mods.
+
+## HPD Evo 4
+This is a competition oriented release.
+* Decrease sloop in steering.
+* ~~Transverse battery placement.~~
+* EF1 rear.
+* ~~Coil over kingpin front suspension.~~
 
 ## HPD GT12
 * Main chassis
