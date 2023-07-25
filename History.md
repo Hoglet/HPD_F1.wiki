@@ -2,7 +2,7 @@
 
 In 2015 I was attending a competition in Östersund and a guy there wanted me to try F1 so he gave me a chassis (a 3Racing FGX ). I mounted electronics in it and entered the competition.
 
-The car was extremely twitchy, low top speed, and as soon as I touched anything it broke... The race was difficult, I had to be extremely careful with throttle, break and steering. In short: I loved it!
+The car was extremely twitchy, low top speed, and as soon as I touched anything it broke... The race was difficult, I had to be extremely careful with throttle, brake and steering. In short: I loved it!
 
 Looking at the car's performance and durability and having been listening to my friends talk about 3D printing I was thinking: "I can do better than this"
 
