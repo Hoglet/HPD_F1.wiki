@@ -3,7 +3,7 @@ So, you have been printing a HPD Evo, tried bashing it around a neighbourhood pa
 ## General preparations
 [Recommended materials](Recommended-materials)  
 [Upgrades](Upgrades)  
-[Settings](Settings)  
+[Settings](General-settings)  
 
 ## Adapting to local rules and conditions
 [Local rules](Local-rules)  
