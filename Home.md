@@ -10,6 +10,5 @@ Contribute by adding information about where to buy parts, how to print, how to 
 [Downloads](Downloads)  
 [Where to buy](Tips-on-where-to-buy-components)  
 [Build instructions](Build-instructions)  
-[Recommended materials](Recommended-materials)  
 [Prepping a race car](Prepping-a-race-car)  
 [Setups](Setups)  
