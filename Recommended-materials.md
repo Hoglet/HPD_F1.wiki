@@ -14,8 +14,10 @@ Even if some parts have been proven to work when printed with these, it is still
 ## Tough PLA
 There are several products in this category, I have personally used [PolyMax™ PLA](https://us.polymaker.com/products/polymax-pla) and [eSUN PLA+](https://www.esun3d.com/pla-pro-product/). 
 
+Positives:
 + Very tough
 + Easy to print
+Negatives:
 - Temperature sensitive <50C
 - Has a tendency to over time  change form under pressure. 
 
@@ -25,9 +27,12 @@ I have extensively and successfully used eSUN PLA+ for most of the car and can r
 PETG promised to be the replacement for PLA; Easy to print and stronger than PLA.
 
 Unfortunately it has not measured up to the hype, the results of attempts to use the material have been disappointing. 
+
+Positives:
 + Easy to print
 + Temperature tolerant (90C)
 + Strong, but...
+Negatives:
 - Explodes on impact.
 
 NOTE: Some products can be better (see difference between standard and tough PLA) so please report if you have a PETG that works well.
@@ -35,18 +40,23 @@ NOTE: Some products can be better (see difference between standard and tough PLA
 ## Nylon
 Nylon is a wonderful material that is virtually indestructible. 
 
+Positives:
 + Very strong: "Indestructible"
 + Temperature tolerant: 80C+
+Negatives:
 - Extremely hard to print.
 - Shrinking
 - Warping
 - Flexible. 
 
 ### Alloy 910 and others(?)
-To fix the inherent problems with pure nylon ther are offerings that 
+To fix the inherent problems with pure nylon there are offerings that improves the situation: We have been using Alloy 910 to good effect.
+
+Positives:
 + Less hard to print.
 + Temperature tolerant (82C).
 + Shrinks and warps less.
+Negatives:
 - Alloy 910 is expensive.
 - Very expensive.
 - Still not easy to print.
