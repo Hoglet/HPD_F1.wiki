@@ -17,6 +17,7 @@ There are several products in this category, I have personally used [PolyMax™ 
 Positives:
 + Very tough
 + Easy to print
+
 Negatives:
 - Temperature sensitive <50C
 - Has a tendency to over time  change form under pressure. 
@@ -32,6 +33,7 @@ Positives:
 + Easy to print
 + Temperature tolerant (90C)
 + Strong, but...
+
 Negatives:
 - Explodes on impact.
 
@@ -43,6 +45,7 @@ Nylon is a wonderful material that is virtually indestructible.
 Positives:
 + Very strong: "Indestructible"
 + Temperature tolerant: 80C+
+
 Negatives:
 - Extremely hard to print.
 - Shrinking
@@ -56,6 +59,7 @@ Positives:
 + Less hard to print.
 + Temperature tolerant (82C).
 + Shrinks and warps less.
+
 Negatives:
 - Alloy 910 is expensive.
 - Very expensive.
@@ -66,7 +70,7 @@ Used for motor mount.
 ## TPU
 
 
-## Polycarbonate
+## Polycarbonate (Lexan)
 
 
 
