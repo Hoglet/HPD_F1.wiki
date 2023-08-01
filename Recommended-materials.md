@@ -68,9 +68,22 @@ Negatives:
 Used for motor mount.
 
 ## TPU
-
+We use TPU filmant of shore 95A hardness for shock absorbing parts (wing mounts). 
 
 ## Polycarbonate (Lexan)
+
+Very promising material. [Prusament PC Blend](https://www.prusa3d.com/category/prusament-pc-blend/) have been extensively tested with good result.
+
+Positives:
++ Relatively easy to print.
++ Heat resistant (110C).
++ Strong and durable.
+
+Negatives:
+- A little more expensive.
+- Sensitive to drafts
+- Needs a printer that can print 275C
+
 
 
 
