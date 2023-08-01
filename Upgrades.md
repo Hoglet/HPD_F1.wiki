@@ -15,14 +15,16 @@ You can use any 49mm -> 65mm shock absorber like the ones to Tamiya TT01/TT02.
 I also suggest [Rear suspension mod](https://www.printables.com/model/523605-hpd-evo-3-rear-supension-modification) as it gives a softer spring rate.
 
 ### Framed rear suspension.
-
+[Framed rear suspension](https://www.printables.com/model/535376-framed-rear-suspension-mod-for-hpd-f1-evo-3) gives a more durable car. As a plus it also limits the suspension travel.
 
 ### Side dampers.
+[Side damper tubes](https://www.printables.com/model/522658-side-damper-tubes-for-rc-f1) gives a more predictable behaviour in bumpy corners.
 
 ### Transverse battery chassis.
-
+[Transverse battery chassis](https://www.printables.com/model/539473-transverse-battery-chassis-mod-for-hpd-f1-evo-3) gives a simpler and more balanced layout. The left/right balance problem you get when having the heavy ESC out on one side and a light receiver on the other is much less pronounced as they are now close together.
 
 ### Competition front suspension.
 
 This is mandated under some regulations and if you are in such region you do not have much of a choice. It is important on high grip indoor tracks.
 
+The [competition front suspension](https://www.printables.com/model/535399-competition-front-suspension-for-hpd-f1-evo-3)] gives possibility to adjust camber and caster which can potentially help on some circumstances. 
