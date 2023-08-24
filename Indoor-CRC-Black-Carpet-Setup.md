@@ -17,6 +17,7 @@ For the updated EVO4 "race suspension", I used the following setup:
 **Rear**
 * Xray 373588 Rear Spring - C 1.8
 * 30k lube in rear damper tubes
+* 35 wt oil in Tamiya TT01 aftermarket shock - spring rate unknown :)
 * Exotek double red compound rubber tires
 * 189mm width
 * 4mm ride height
