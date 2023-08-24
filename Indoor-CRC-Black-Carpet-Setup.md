@@ -1,8 +1,26 @@
 **Indoor CRC Black Carpet Setup**
 
-For running the HPD F1 on CRC black carpet, you will need to make a few small adjustments depending on the track you race at. Most require lexan bodies to prevent tearing of the carpet. The Montech F18 body fits the EVO2 with minimal trimming. In addition, the Montech front and rear wings also fit the chassis without modifications. I used the Montech MTB-015-007 rear wing and MTB-017-006 front wing.
+For running the HPD F1 on CRC black carpet, you will need to make a few small adjustments depending on the track you race at. Most require lexan bodies to prevent tearing of the carpet. The Montech F18 body fits the EVO2/3/4 with minimal trimming. In addition, the Montech front and rear wings also fit the chassis without modifications. I used the Montech MTB-015-007 rear wing and MTB-017-006 front wing.
 If you wish to run a carbon/steel axle from a Roche/Exotek/CRC, you will need to print some adjusters so the rear pod works with the standard 1/4 flanged bearings. You can print them here: [Axle Adapters](https://www.thingiverse.com/thing:5854531). They are able to be rotated to adjust the wheel base and/or ride height to compensate for foam tire wear or ride height adjustment.
-For the front end of the EVO2, you can stack small washers under the front spring to adjust the ride height upwards, and use the grub screws to adjust the ride height downwards.
+For the updated EVO4 "race suspension", I used the following setup:
+
+**Front**
+* Xray 372180 Front Spring - C 3.5
+* 10k lube on front kingpins
+* 1 degree camber
+* 0.5 degree toe out
+* 2 caster spacers in rear of upper a-arm, 1 caster spacer in front
+* Exotek Red compound rubber tires
+* 186mm width
+* 4mm ride height
+
+**Rear**
+* Xray 373588 Rear Spring - C 1.8
+* 30k lube in rear damper tubes
+* Exotek double red compound rubber tires
+* 189mm width
+* 4mm ride height
+
 
 For handy reference, here are some US based class rules for indoor carpet racing. The EVO2/EVO3 car will need weight added but fits within the class (My car as it sits has 187 mm width, 265 mm wheelbase).
 >     - [ ] UF1, F2 class
