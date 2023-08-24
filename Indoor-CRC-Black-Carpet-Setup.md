@@ -9,7 +9,7 @@ For the updated EVO4 "race suspension", I used the following setup:
 * 10k lube on front kingpins
 * 1 degree camber
 * 0.5 degree toe out
-* 2 caster spacers in rear of upper a-arm, 1 caster spacer in front
+* 2 caster spacers in front of upper a-arm, 1 caster spacer in rear
 * Exotek Red compound rubber tires
 * 186mm width
 * 4mm ride height
