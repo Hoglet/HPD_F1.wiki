@@ -5,7 +5,7 @@ If you wish to run a carbon/steel axle from a Roche/Exotek/CRC, you will need to
 For the updated EVO4 "race suspension", I used the following setup:
 
 **Front**
-* Xray 372180 Front Spring - C 3.5
+* Xray 372180 Front Spring - C 3.5 (up or down one step as needed for track layout)
 * 10k lube on front kingpins
 * 1 degree camber
 * 0.5 degree toe out
