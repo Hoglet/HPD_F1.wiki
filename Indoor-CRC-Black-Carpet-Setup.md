@@ -22,6 +22,8 @@ For the updated EVO4 "race suspension", I used the following setup:
 * 189mm width
 * 4mm ride height
 
+This setup gives a good balance IMO of turn in and stability. I played with the rear spring rates and the stiffer rear keeps the front inside tire down under tight corners and long sweepers. Caster has a large impact on the handling of the car indoors on tight tracks so try and adjust the spacers as needed as well.
+
 
 For handy reference, here are some US based class rules for indoor carpet racing. The EVO2/EVO3 car will need weight added but fits within the class (My car as it sits has 187 mm width, 265 mm wheelbase).
 >     - [ ] UF1, F2 class
