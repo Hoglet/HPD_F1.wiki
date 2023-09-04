@@ -39,5 +39,5 @@
 **Shock:** Hobbyking Track Star  
 **Side damper oil:** 4000 cst  
 **Main shock oil:** 350 cst  
-**Main spring:** Hobby king blue (softest)  
+**Main spring:** Hobbyking Trackstr blue (softest)  
 
