@@ -1,8 +1,9 @@
 ## General
+
 | --- | --- |
-|Venue:| Hammarängen Raceway|
-|Track Characteristics:| Medium speed track |
-|Date: | 2023-09-03 |
+| Venue:| Hammarängen Raceway |
+| Track Characteristics: | Medium speed track |
+| Date: | 2023-09-03 |
 
 ### Weather
 |Generall:| Clear sky |
