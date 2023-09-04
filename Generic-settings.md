@@ -10,6 +10,7 @@
 
 ## General 
 **Model:**  EVO 4 ( Early prototype )    
+**Body:** [Bodyshell for HPD F1 Evo2](https://cults3d.com/en/creations/bodyshell-for-hpd-f1-evo2)  
 **ESC:** Hobbywing XR10 Justock G3  
 **Motor:**  Justock 21.5T G2.1   
 **Battery:** Gens ACE Redline 4000mAh LiPo-HV low profile. ( charged to 8.4V )  
