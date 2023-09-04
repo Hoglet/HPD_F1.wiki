@@ -9,7 +9,7 @@
 **Track:**  20°C  
 
 ## General 
-**Model:**  EVO 4 (Early prototype)
+**Model:**  EVO 4 ( Early prototype )
 **Motor:**  Justock 21.5T G2.1   
 **Tyres:**  Hudy  
 **Pinion:**  29T  
