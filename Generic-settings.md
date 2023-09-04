@@ -1,17 +1,14 @@
-## General
-
+## Location
 **Venue:** Hammarängen Raceway  
 **Characteristics:** Medium speed track   
 **Date:**     2023-09-03   
 
 ### Weather
-
 **General:** Clear sky  
 **Ambient:** 18°C  
 **Track:**  20°C  
 
 ## General 
-
 **Model:**  Early prototype EVO 4  
 **Motor:**  Justock 21.5T G2.1   
 **Tyres:**  Hudy  
