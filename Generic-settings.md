@@ -10,7 +10,9 @@
 
 ## General 
 **Model:**  EVO 4 ( Early prototype )    
+**ESC:** Hobbywing XR10 Justock G3
 **Motor:**  Justock 21.5T G2.1   
+**Battery:** Gens ACE Redline 4000mAh LiPo-HV low profile. ( charged to 8.4V )  
 **Tyres:**  Hudy  
 **Pinion:**  29T  
 **Spur:**  62T   
