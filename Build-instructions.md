@@ -7,7 +7,8 @@
 [Building the ball differential](https://www.instructables.com/HPD-F1-Evo-2-Ball-Differential/)
 
 # Evo 3
-[Building the EVO 3 Sport](Building-EVO-3)  
+[Building the EVO 3 Sport](Building-EVO-3-Sport)  
+[Building the EVO 3 Race](Building-EVO-3-Race)  
 [Building the ball differential](https://www.instructables.com/HPD-F1-Evo-2-Ball-Differential/)
 
 
