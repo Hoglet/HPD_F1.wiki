@@ -52,7 +52,8 @@ If the ball still binds then you can use a ball screw ( [Traxxas 1942](https://t
 
 ### Assembly videos
 The race version is essentially a EVO 3 sport with the upgrades. So looking at the sport videos AND the upgrade videos should be getting you there. If not contact me/us on Discord.
-[EVO 3 Sport assembly playlist on youtube](https://youtube.com/playlist?list=PLBAbzl-6aJS0D7NuAqSE4QSQKPhGymjhK)
-[EVO 3 Framed rear suspension assembly](https://youtu.be/MIoNdbZgsmc?si=77NdpR5dY37WR-yD)
-[EVO 3 Competition front suspension assembly](https://youtu.be/YCYrIrvxKEY?si=0Gj8YztmEnb9Oa60)
-[EVO 3 Transverse battery mod assembly](https://youtu.be/oslKe1JnFZo?si=J7pY7aYxIiq2hinA)
+
+[EVO 3 Sport assembly playlist on youtube](https://youtube.com/playlist?list=PLBAbzl-6aJS0D7NuAqSE4QSQKPhGymjhK)  
+[EVO 3 Framed rear suspension assembly](https://youtu.be/MIoNdbZgsmc?si=77NdpR5dY37WR-yD)  
+[EVO 3 Competition front suspension assembly](https://youtu.be/YCYrIrvxKEY?si=0Gj8YztmEnb9Oa60)  
+[EVO 3 Transverse battery mod assembly](https://youtu.be/oslKe1JnFZo?si=J7pY7aYxIiq2hinA)  
