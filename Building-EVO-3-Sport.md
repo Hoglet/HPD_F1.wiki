@@ -1,5 +1,4 @@
 
-
 ## BOM
 
 ### Screws
@@ -21,7 +20,6 @@
 ### Nuts
 |Amount	| Description                    |  Part no     | Comment |
 |---	|---                             |---           |---      |
-|  15   | 5.8mm ball end                 | Traxxas 1942 |         |
 |  4    | M3 nut                         | ISO 4032     |         |
 |  2    | M4 nylock nut                  | ISO 7040     |         |
 
