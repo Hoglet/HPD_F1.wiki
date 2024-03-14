@@ -11,6 +11,7 @@ European sources here
 
 
 ## UK & Ireland
+* [M4x25 hexagon head screw](https://www.amazon.co.uk/gp/product/B07NXVSMMF/)
 * [M3x16 grub screws](https://www.amazon.co.uk/16mm-Socket-Grub-Screw-Point/dp/B08G7YR36V/)
 * [M3 button head screws](https://www.amazon.co.uk/gp/product/B09ZTP9WDL)
 * [8x12x3.5mm ball bearings](https://www.amazon.co.uk/XIKE-MR128ZZ-Miniature-Bearings-8x12x3-5mm/dp/B09PBL72PN/)
