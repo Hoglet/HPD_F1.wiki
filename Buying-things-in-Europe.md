@@ -10,7 +10,7 @@ European sources here
 [Gasket for the diff  86-9001](https://www.biltema.no/bygg/vvs/rorinstallationer/avloppsror/gummipackning-2000020986 )
 
 
-## UK & Ireland
+## Ireland
 * [M4x25 hexagon head screw](https://www.amazon.co.uk/gp/product/B07NXVSMMF/)
 * [M3x16 grub screws](https://www.amazon.co.uk/16mm-Socket-Grub-Screw-Point/dp/B08G7YR36V/)
 * [M3 button head screws](https://www.amazon.co.uk/gp/product/B09ZTP9WDL)
@@ -19,3 +19,4 @@ European sources here
 * [10x15x4mm ball bearings](https://www.amazon.co.uk/XIKE-Pre-lubricated-Performance-Effective-10x15x4mm/dp/B09ZFDX3YH)
 * [Ball ends/Rods - Traxxas 1942](https://www.eurorc.com/product/2993/traxxas-long-and-short-rod-and-ball-ends)
 * [Wheels/Tyres](https://www.eurorc.com/category/1094/formula)
+* [Shorty Battery](https://www.radiocontrolledshop.ie/car-hardcase-lipo-battery-hard-case-lipos/1815-dinogy-giant-power-graphene-20-2s-74v-4400mah-65c-car-shorty-hardcase-lipo-battery-pack-dublin-ireland.html)
