@@ -17,5 +17,5 @@ European sources here
 * [8x12x3.5mm ball bearings](https://www.amazon.co.uk/XIKE-MR128ZZ-Miniature-Bearings-8x12x3-5mm/dp/B09PBL72PN/)
 * [6x10x3mm ball bearings](https://www.amazon.co.uk/XIKE-MR106ZZ-Miniature-Bearings-6x10x3mm/dp/B09PBKZH2S/)
 * [10x15x4mm ball bearings](https://www.amazon.co.uk/XIKE-Pre-lubricated-Performance-Effective-10x15x4mm/dp/B09ZFDX3YH)
-* [Traxxas 1942](https://www.eurorc.com/product/2993/traxxas-long-and-short-rod-and-ball-ends)
+* [Ball ends/Rods - Traxxas 1942](https://www.eurorc.com/product/2993/traxxas-long-and-short-rod-and-ball-ends)
 * [Wheels/Tyres](https://www.eurorc.com/category/1094/formula)
