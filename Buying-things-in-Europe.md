@@ -5,10 +5,11 @@ European sources here
 [Ball bearings](https://www.kullagergrossisten.se/en/category/bearings)  
 [Gasket for the diff  86-9001](https://www.biltema.se/bygg/vvs/rorinstallationer/avloppsror/gummipackning-2000020986 )  
 [Ball ends](https://www.kullagergrossisten.se/en/product/trx1942-kulleder-langa---korta--traxxas-)
+[Motor & ESC](https://www.elefun.se/p/prod.aspx?v=47553)
 
 ## Norway
-[Gasket for the diff  86-9001](https://www.biltema.no/bygg/vvs/rorinstallationer/avloppsror/gummipackning-2000020986 )
-
+[Gasket for the diff  86-9001](https://www.biltema.no/bygg/vvs/rorinstallationer/avloppsror/gummipackning-2000020986)
+[Motor & ESC](https://www.elefun.se/p/prod.aspx?v=47553)
 
 ## Ireland
 * [Countersunk head screws](https://www.amazon.co.uk/dp/B0734Q7DDG)
@@ -23,3 +24,4 @@ European sources here
 * Ball ends/Rods - Traxxas 1942: [Wheelspin Models](https://wheelspinmodels.co.uk/i/120/), [EuroRC](https://www.eurorc.com/product/2993/traxxas-long-and-short-rod-and-ball-ends)
 * [Low profile servo](https://wheelspinmodels.co.uk/i/345106/)
 * [Shorty Battery](https://www.radiocontrolledshop.ie/car-hardcase-lipo-battery-hard-case-lipos/1815-dinogy-giant-power-graphene-20-2s-74v-4400mah-65c-car-shorty-hardcase-lipo-battery-pack-dublin-ireland.html)
+* [Motor & ESC](https://wheelspinmodels.co.uk/i/339475/)
