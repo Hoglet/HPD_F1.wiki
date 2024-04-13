@@ -40,9 +40,9 @@ For competition you should consider to print the most exposed parts in something
 ### Bearings
 |Amount	| Description                    |  Part no     | Comment |
 |---	|---                             |---           |---      |
-|  3    | 8x12x3.5mm ball bearing        |              |         |
-|  4    | 6x10x3mm ball bearing          |              |         |
-|  2    | 10x15x4mm flanged ball bearing |              |         |
+|  3    | 8x12x3.5mm ball bearing        |              | Servo saver      |
+|  4    | 6x10x3mm ball bearing          |              | Front wheels      |
+|  2    | 10x15x4mm flanged ball bearing |              | For printed rear axle  |
 |  1    | 2x6x3mm ball bearing           |              | Pod stabilizer  |
 
 ### Misc
