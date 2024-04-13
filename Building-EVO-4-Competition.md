@@ -3,7 +3,7 @@ EVO 4 Competition is under development as is this instruction:
 Before starting to build you should consider that this model can be used as a parking lot basher, a competition racer or something in between. 
 
 ### Parking lot basher.
-You do not need adjustments of differential, it is for fun. So you can use the non adjustable upper arms (2 turnbuckles less) and threaded rods for steering linkage. 
+You do not need adjustments of camber or a  differential when driving for fun. So you can use the non adjustable upper arms (2 turnbuckles less) and threaded rods for steering linkage and the simple printed rear axle provided. 
 
 ### Competition.
 You might still not need camber adjustment  but you should use a better rear axle. Either you buy a third party differential axle or you print and manufacture your own with carbon tubes. Different bearings are needed for all those choices.
@@ -36,10 +36,6 @@ For competition you should consider to print the most exposed parts in something
 |---	|---                             |---           |---      |
 |  2    | M3 nut                         | ISO 4032     | Securing king pin        |
 |  2    | M4 nylock nut                  | ISO 7040     | Securing front wheels       |
-
-### Turnbuckles
-|Amount	| Description                    |  Part no     | Comment |
-|---	|---                             |---           |---      |
 
 ### Bearings
 |Amount	| Description                    |  Part no     | Comment |
