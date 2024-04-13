@@ -1,29 +1,45 @@
 EVO 4 Competition is under development as is this instruction:
+## Preamble
+Before starting to build you should consider that this model can be used as a parking lot basher, a competition racer or something in between. 
 
+### Parking lot basher.
+You do not need adjustments of differential, it is for fun. So you can use the non adjustable upper arms (2 turnbuckles less) and threaded rods for steering linkage. 
+
+### Competition.
+You might still not need camber adjustment  but you should use a better rear axle. Either you buy a third party differential axle or you print and manufacture your own with carbon tubes. Different bearings are needed for all those choices.
+You also need to print the motor mount in something heat resistant as motors are getting hot during competitions, but you probably already know that.
+
+## Materials
+For a the basher then more impact resistant PLA is recomended (Esun PLA+ and Polymaker PolyMax are two great alternatives) 
+
+For competition you should consider to print the most exposed parts in something stronger like Prusament PC blend.
 
 ## BOM
 
 ### Screws
 |Amount	| Description                    |  Part no     | Comment |
 |---	|---                             |---           |---      |
-|  2    | M4x20 counter sunk screw       | ISO 10642  	|         |
-|  2    | M4x25 Hexagon head screw       | ISO 4017     |         |
+|  2    | M4x20 counter sunk screw       | ISO 10642  	| For mounting front wing |
+|  2    | M4x25 Hexagon head screw       | ISO 4017     | For front axle        |
+|  2    | M3x35 Hexagon head screw with short threads | ISO ? | King pins. You might use equivalent socket head screws instead|
 |       |                                |       	|         |
-| 15    | M3x14 counter sunk screw       | ISO 10642  	|         |
-| 31    | M3x10 counter sunk screw       | ISO 10642  	|         |
-|  10   | M3x8  button head screw        | ISO 7380     |         |
-|  4    | M3x12 button head screw        | ISO 7380     |         |
+| 1     | M3x14 counter sunk screw       | ISO 10642  	| Pod swivel mounting   |
+| 50    | M3x10 counter sunk screw       | ISO 10642  	|         |
+|  2    | M3x12  button head screw        | ISO 7380    | For mounting rear wing        |
 |  2    | M3x20 button head screw        | ISO 7380     | Side spring adjustment        |
-|  5    | M3x6  socket head screw        | ISO 4762     | Smooth outside, not serrated! |
-|  2    | M3x10 socket head screw        | ISO 4762     |         |
-|  8    | M3x16 grub screw               | ISO 4026     |         |
-|  1    | M2x10 socket head screw        | ISO 4762     | Pod stabilization screw        |
+|  6    | M3x10 socket head screw        | ISO 4762     | Smooth outside, not serrated! |
+|  8    | M3x16 grub screw               | ISO 4026     | For side shocks and droop adjustment  |
+|  1    | M2x10 socket head screw        | ISO 4762     | Pod stabilization screw, buy spares as they might bend |
 
 ### Nuts
 |Amount	| Description                    |  Part no     | Comment |
 |---	|---                             |---           |---      |
-|  4    | M3 nut                         | ISO 4032     |         |
-|  2    | M4 nylock nut                  | ISO 7040     |         |
+|  2    | M3 nut                         | ISO 4032     | Securing king pin        |
+|  2    | M4 nylock nut                  | ISO 7040     | Securing front wheels       |
+
+### Turnbuckles
+|Amount	| Description                    |  Part no     | Comment |
+|---	|---                             |---           |---      |
 
 ### Bearings
 |Amount	| Description                    |  Part no     | Comment |
@@ -37,6 +53,8 @@ EVO 4 Competition is under development as is this instruction:
 |Amount	| Description                    |  Part no     | Comment |
 |---	|---                             |---           |---      |
 |  5    | 5.8mm ball end                 | Traxxas 1942 |         |
+|  2    | M3x24mm turnbuckle             | -            | A 24mm long threaded M3 rod is also usable | 
+|  1    | M3x45mm turnbuckle             | -            | For servo linkage. A threaded rod also works |
 |  1pr  | Front Wheels and tyres         |              | Ask at your local track or in our discord forum |        |
 |  1pr  | Rear Wheels and tyres          |              | Ask at your local track or in our discord forum |        |
 |  1    | Low profile std servo          |              |         |
