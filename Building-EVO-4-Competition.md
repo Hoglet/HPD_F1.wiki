@@ -15,7 +15,7 @@ For a the basher then more impact resistant PLA is recomended (Esun PLA+ and Pol
 For competition you should consider to print the most exposed parts in something stronger like Prusament PC blend.
 
 ## BOM
-
+**Note:** This list contains "hex" screws but you may use equivalent torx, philips or other system of your choice. Lengths are also more of a recommendation, you may often use longer or shorter screws.
 ### Screws
 |Amount	| Description                    |  Part no     | Comment |
 |---	|---                             |---           |---      |
