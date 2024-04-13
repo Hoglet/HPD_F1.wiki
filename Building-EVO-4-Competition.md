@@ -23,7 +23,7 @@ For competition you should consider to print the most exposed parts in something
 |  2    | M4x25 Hexagon head screw       | ISO 4017     | For front axle        |
 |  2    | M3x35 Hexagon head screw with short threads | ISO ? | King pins. You might use equivalent socket head screws instead|
 |       |                                |       	|         |
-| 1     | M3x14 counter sunk screw       | ISO 10642  	| Pod swivel mounting   |
+| 7     | M3x14 counter sunk screw       | ISO 10642  	| Pod swivel mounting and steering linkage  |
 | 50    | M3x10 counter sunk screw       | ISO 10642  	|         |
 |  2    | M3x12  button head screw        | ISO 7380    | For mounting rear wing        |
 |  2    | M3x20 button head screw        | ISO 7380     | Side spring adjustment        |
