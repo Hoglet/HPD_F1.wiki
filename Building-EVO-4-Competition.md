@@ -19,7 +19,7 @@ For competition you should consider to print the most exposed parts in something
 ### Screws
 |Amount	| Description                    |  Part no     | Comment |
 |---	|---                             |---           |---      |
-|  2    | M4x20 counter sunk screw       | ISO 10642  	| For mounting front wing |
+|  2    | M4x20 counter sunk screw       | ISO&nbsp;10642  	| For mounting front wing |
 |  2    | M4x25 Hexagon head screw       | ISO 4017     | For front axle        |
 |  2    | M3x35 Hexagon head screw with short threads | ISO-4014 | King pins. You might use equivalent socket head screws instead|
 |       |                                |       	|         |
