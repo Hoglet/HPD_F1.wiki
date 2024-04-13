@@ -7,7 +7,7 @@ You do not need adjustments of camber or a  differential when driving for fun. S
 
 ### Competition.
 You might still not need camber adjustment  but you should use a better rear axle. Either you buy a third party differential axle or you print and manufacture your own with carbon tubes. Different bearings are needed for all those choices.
-You also need to print the motor mount in something heat resistant as motors are getting hot during competitions, but you probably already know that.
+You also need to print the motor mount in something heat resistant as motors are getting hot during competitions, but you probably already knew that.
 
 ## Materials
 For a the basher then more impact resistant PLA is recomended (Esun PLA+ and Polymaker PolyMax are two great alternatives) 
