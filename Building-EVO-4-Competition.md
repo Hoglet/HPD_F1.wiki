@@ -16,6 +16,9 @@ For competition you should consider to print the most exposed parts in something
 
 ## BOM
 **Note:** This list contains "hex" screws but you may use equivalent torx, philips or other system of your choice. Lengths are also more of a recommendation, you may often use longer or shorter screws.
+
+Look at this conversion table [Screw Standards](screw-standards)  
+
 ### Screws
 |Amount	| Description                    |  Part no     | Comment |
 |---	|---                             |---           |---      |
