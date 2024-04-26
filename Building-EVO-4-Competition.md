@@ -46,6 +46,7 @@ Look at this conversion table [Screw Standards](screw-standards)
 |  3    | 8x12x3.5mm ball bearing        |              | Servo saver      |
 |  4    | 6x10x3mm ball bearing          |              | Front wheels      |
 |  2    | 10x15x4mm flanged ball bearing |              | For printed rear axle  |
+|  2    | 8x12x3.5mm flanged ball bearing |             | For Carbon rear axle   |
 |  1    | 2x6x3mm ball bearing           |              | Pod stabilizer  |
 
 ### Misc
