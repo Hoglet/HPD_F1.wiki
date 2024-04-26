@@ -53,7 +53,8 @@ Look at this conversion table [Screw Standards](screw-standards)
 |Amount	| Description                    |  Part no     | Comment |
 |---	|---                             |---           |---      |
 |  5    | 5.8mm ball end                 | Traxxas 1942 |         |
-|  2    | M3x24mm turnbuckle             | -            | A 24mm long threaded M3 rod is also usable | 
+|  2    | M3x24mm turnbuckle             | -            | For camber. 24mm long threaded M3 rod is also usable | 
+|  2    | M3x35mm turnbuckle             | -            | For toe/steering. 35 mm long threaded M3 rod is also usable | 
 |  1    | M3x45mm turnbuckle             | -            | For servo linkage. A threaded rod also works |
 |  1pr  | Front Wheels and tyres         |              | Ask at your local track or in our discord forum |        |
 |  1pr  | Rear Wheels and tyres          |              | Ask at your local track or in our discord forum |        |
