@@ -30,7 +30,7 @@ Look at this conversion table [Screw Standards](screw-standards)
 | 50    | M3x10 counter sunk screw       | ISO 10642  	|         |
 |  2    | M3x12  button head screw        | ISO 7380    | For mounting rear wing        |
 |  2    | M3x20 button head screw        | ISO 7380     | Side spring adjustment        |
-|  6    | M3x10 socket head screw        | ISO 4762     | Smooth outside, not serrated! |
+|  6    | M3x10 socket head screw        | ISO 4762     | Smooth outside, not serrated!<br/> Ensure socket cap heads for front arm pivots are to specification and have a diameter between (5.32-5.5mm), smaller will result in excess play |
 |  8    | M3x16 grub screw               | ISO 4026     | For side shocks and droop adjustment  |
 |  1    | M2x10 socket head screw        | ISO 4762     | Pod stabilization screw, buy spares as they might bend |
 
