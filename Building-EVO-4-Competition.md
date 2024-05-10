@@ -37,8 +37,9 @@ Look at this conversion table [Screw Standards](screw-standards)
 ### Nuts
 |Amount	| Description                    |  Part no     | Comment |
 |---	|---                             |---           |---      |
-|  2    | M3 nut                         | ISO 4032     | Securing king pin        |
-|  2    | M4 nylock nut                  | ISO 7040     | Securing front wheels       |
+|  4    | M3 nut                         | ISO 4032     | Side dampers "ball"      |
+|  2    | M3 nylock nut                  | ISO 7040     | Securing king pin        |
+|  2    | M4 nylock nut                  | ISO 7040     | Securing front wheels    |
 
 ### Bearings
 |Amount	| Description                    |  Part no     | Comment |
