@@ -1,4 +1,6 @@
-EVO 4 Competition is under development as is this instruction:
+Please use the build manual found here: [HPD F1 EVO 4 Competition.pdf](https://drive.google.com/file/d/1feEVz2hPkcTOHrT3wOVEy1kCK9wqR7Q3/view?usp=sharing)
+
+
 ## Preamble
 Before starting to build you should consider that this model can be used as a parking lot basher, a competition racer or something in between. 
 
