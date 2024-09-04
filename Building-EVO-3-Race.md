@@ -1,4 +1,6 @@
 
+You can also look in the manual for Evo 4 as there are many similarities: [HPD F1 EVO 4 Competition.pdf](https://drive.google.com/file/d/1feEVz2hPkcTOHrT3wOVEy1kCK9wqR7Q3/view?usp=sharing)
+
 ## BOM
 
 ### Screws
